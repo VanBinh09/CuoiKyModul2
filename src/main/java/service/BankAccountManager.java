@@ -152,7 +152,13 @@ public class BankAccountManager {
             return;
         }
         for (TaiKhoanNganHang a : accounts) {
-            System.out.println(a.toString());
+            if (a instanceof TaiKhoanTietKiem) {
+                System.out.println("[TIẾT KIỆM] " + a);
+            } else if (a instanceof TaiKhoanThanhToan) {
+                System.out.println("[THANH TOÁN] " + a);
+            }else {
+                System.out.println("[KHÁC] " + a);
+            }
         }
     }
 
